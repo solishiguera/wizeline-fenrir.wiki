@@ -1,5 +1,6 @@
 # Welcome to the wizeline-fenrir wiki!
 
+![Logo Fenrir](https://drive.google.com/drive/u/0/folders/0AI2OLajKd_sDUk9PVA)
 ## Valores
 Honestidad: Hablar con la verdad, siempre con respeto.
 Empatía: Entender las necesidades y contextos de los demás, desde su perspectiva.
