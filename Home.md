@@ -1,8 +1,12 @@
-# Welcome to the wizeline-fenrir wiki!
+# **Wizeline - Fenrir**
+***
+
 
 <p align="center">
   <img width="350" height=auto src="https://user-images.githubusercontent.com/69832749/155037522-d8127bf6-cbb1-4f7d-aa87-abed62a8322b.jpeg">
 </p>
+
+***
 
 ### Integrantes
 * Ana Lucia Vea Téllez - A00227499
@@ -23,7 +27,3 @@ Somos un equipo  que resuelve problemas a través del software de calidad que ag
 ## Visión
 
 Transformar la vida de nuestros socios a través de productos y servicios de calidad.
-
-
-
-
