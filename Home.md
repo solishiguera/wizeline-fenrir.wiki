@@ -28,9 +28,9 @@ Transformar la vida de nuestros socios a través de productos y servicios de cal
 El sistema de Wizeline Questions contiene preguntas sin respuestas, repetitivas y en algunas ocasiones con tono agresivo, esto hace que el sistema no sea de todo eficiente y tampoco logre ser un lugar seguro. 
 
 ## Objetivo del proyecto 
-- Ambiente amigable.  
-- Preguntas de calidad con respuestas.
-- Evitar preguntas repetidas.
+- Reducción del 95% de las preguntas con tono inadecuado.
+- Aumentar al 70% el total de preguntas respondidas.
+- Reducir la cantidad de preguntas repetidas en un 50%.
 - Entregar producto el 10 de Junio.
 
 ## Beneficios
