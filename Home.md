@@ -8,15 +8,6 @@
 
 ***
 
-### Integrantes
-<ul align="center">
-<li>Ana Lucia Vea Téllez - A00227499 </li>
-<li>Joaquín Arturo Beltrán López - A00827019 </li>
-<li>Samuel William Ramìrez Ferris - A00571548 </li>
-<li>Sebastian Rodriguez Salinas - A00827463 </li>
-<li>Diego Solis Higuera - A00827847 </li>
-</ul>
-
 ## Valores
 * Honestidad: Hablar con la verdad, siempre con respeto.
 * Empatía: Entender las necesidades y contextos de los demás, desde su perspectiva.
