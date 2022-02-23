@@ -50,4 +50,5 @@ La aplicacion web tiene como usuarios finales a los colaboradores de Wizeline, d
 ***
 ## Diseño de aplicación web 
 ### [Mockup primer nivel](https://www.figma.com/file/zd0J1oor380xbDEjwNTd9F/Untitled?node-id=0%3A1)
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2Fzd0J1oor380xbDEjwNTd9F%2FWizeline-Questions%3Fnode-id%3D26%253A426%26scaling%3Dscale-down%26page-id%3D0%253A1%26starting-point-node-id%3D26%253A426%26show-proto-sidebar%3D1" allowfullscreen></iframe>
  
